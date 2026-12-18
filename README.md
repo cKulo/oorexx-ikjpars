@@ -150,7 +150,7 @@ exit
 | `parse(cmdString [, options])` | Parses `cmdString` and returns the `PDL.` stem. Options: `HELP` / `NOHELP`, `PROMPT` / `NOPROMPT`, `MSG` / `NOMSG`, `TRACE` / `NOTRACE`. |
 | `DisableKeyWordName(id, name)` | Dynamically disables a specific keyword name before calling `parse`. |
 | `PrintPDL([stemName])` | Prints all entries of the resulting `PDL.` stem for debugging. |
-
+| `PrintPCL([stemName [, offset]])` | Prints all entries of the resulting `PCL.` stem for debugging. |
 ---
 
 ## PDL Return Structure
