@@ -162,6 +162,18 @@ exit
 * `PDL.<LABEL>.DATA.n` — `n`-th parsed value (or `.n.1` and `.n.2` when `RANGE` is active).
 
 ---
+## Running the Test Suite
+
+The repository includes a self-contained unit test suite (`tests/test_parse.rex`) with zero external dependencies that verifies positional arguments, keywords, abbreviations, aliases, subcommands, ranges, lists, help output, and custom `VALIDCK` methods.
+
+To run all tests:
+
+```bash
+cd tests
+rexx test_parse.rex
+```
+
+The script outputs a pass/fail summary for each test case and exits with return code `0` if all tests succeed (or `1` if any assertion fails).
 
 ## Author & License
 
