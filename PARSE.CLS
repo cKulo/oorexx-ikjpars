@@ -413,7 +413,7 @@
 --    serve no purpose in these cases.
 --    
 --    ALPHA       An alphabetic character or one of the special characters
---                $, #, ง. ALPHA is the default value for both the FIRST and
+--                $, #, ยง. ALPHA is the default value for both the FIRST and
 --                the OTHER operands.
 --                
 --    NUMERIC     A digit, 0-9.
@@ -830,10 +830,10 @@
 	HT = '09'x
 	CR = '0D'x
 	
-	GLB.Alpha = xrange('a','z') || xrange('A','Z') || '$#ง'
+	GLB.Alpha = xrange('a','z') || xrange('A','Z') || '$#ยง'
 	GLB.Numeric = xrange('0','9')
 	GLB.Alphanum = GLB.Alpha || GLB.Numeric
-	GLB.Any = GLB.Alphanum || '@!ง$%&/()<>=?*+#-_.'
+	GLB.Any = GLB.Alphanum || '@!ยง$%&/()<>=?*+#-_.'
 	GLB.Hexadecimal = xrange('0','9')xrange('a','f')xrange('A','F')
 	
 	GLB.CMDDelimiter = HT' ,'CR'.()&;-/''='
@@ -1828,7 +1828,7 @@ Attention:
 				end
 			end
 		do z1 = 1 to PCL.x1.KEYWD.y1.ALIAS.0
-			do i = 1 to length(PCL.x1.KEYWD.y1.NAME)
+			do i = 1 to length(PCL.x1.KEYWD.y1.ALIAS.z1.NAME)
 				if countstr(' 'left(PCL.x1.KEYWD.y1.ALIAS.z1.NAME, i), KeyList) = 1 then do
 					-- valid keyword abbreviation
 					PCL.x1.KEYWD.y1.ALIAS.z1.MINLEN = i
@@ -3074,7 +3074,7 @@ Attention:
 					say o || PCL'.'x1'.KEYWD.'x2'.SUBFLDID = "'PCL.x1.KEYWD.x2.SUBFLDID'"'
 					end
 				end
-			when o || PCL.x1.PCE = 'SUBF' then do
+			when PCL.x1.PCE = 'SUBF' then do
 				say
 				say o || PCL'.'x1'.ID       = "'PCL.x1.ID'"'
 				say o || PCL'.'x1'.PCE      = "'PCL.x1.PCE'"'
